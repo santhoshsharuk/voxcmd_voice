@@ -1,0 +1,9 @@
+SpeechRecognition
+pyttsx3
+pyaudio
+pyautogui
+colorama
+google-generativeai
+pystray
+Pillow
+keyboard
